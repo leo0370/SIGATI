@@ -1,0 +1,26 @@
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+# dependencias y entornos
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+# generados / temporales
+frontend/dist/
+dist/
+build/
+.local/
+*.log
+.DS_Store
+Thumbs.db
+# datos sensibles
+*credentials*
+*credenciales*
+*passwords*
+*_secrets*

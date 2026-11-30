@@ -1,0 +1,21 @@
+SIGATI — CAMBIOS DESDE EL ZIP ORIGINAL
+=====================================
+- Se preserva React + Flask, ahora con modelos alineados a sigati_db de MySQL 8.4.
+- Se usa la base creada por el estudiante: no DROP, no CREATE ALL ni borrado de datos.
+- Seeder idempotente: usuarios ficticios y un activo (sin repetir catálogos).
+- Portal del funcionario: dos accesos destacados (mockup 10).
+- SIGATI Express: botones visuales, selección de gravedad, servicio precargado, descripción sugerida editables (mockup 11).
+- Confirmación: ticket y número de seguimiento, aviso de recurrencia (mockup 12).
+- Rutas CRUD básicas para tickets, inventario, usuarios y seguimiento técnico.
+- Panel de analítica y exportación CSV.
+- Protección básica de sesiones y token CSRF para peticiones con cambios.
+- Comparación de prioridad por puntaje (evita error por Critica/Crítica).
+- Endpoint /api/health que verifica conexión efectiva y cuenta las tablas MySQL.
+
+VERIFICACIONES REALIZADAS EN ESTE ENTORNO:
+- Compilación de sintaxis Python: correcta.
+- Pruebas unitarias de rules.py: 3 test OK.
+- Integración MySQL de Laragon y frontend en navegador: NO ejecutada aquí (no hay acceso a ese equipo/servidor, ni dependencias npm en el entorno).
+- Para validar integración completa, seguir README y capturar evidencias reales.
+
+IMPORTANTE: no representa sistema certificado ni probado para producción sanitaria.
